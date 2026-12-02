@@ -303,6 +303,48 @@ h1, h2, h3 {
   font-size: 1.1875rem;
 }
 
+.first-timers {
+  padding: 3.5rem var(--gutter);
+  background: var(--sand);
+  color: var(--ink);
+}
+
+.first-timers h2 {
+  font-size: clamp(2.5rem, 11vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+
+.first-timers .first-timers-lead {
+  margin: 0 0 2rem;
+  max-width: 38rem;
+  font-size: 1.1875rem;
+}
+
+.fears {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.fears li {
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--orange);
+}
+
+.fears p { margin: 0; max-width: 36rem; }
+
+.fears .fear {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.625rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.answer { color: var(--ink-soft); }
+
 .site-footer {
   background: var(--ink);
   border-top: 2px solid var(--orange);
@@ -376,9 +418,14 @@ h1, h2, h3 {
 
   .program-list { grid-template-columns: 1fr 1fr; gap: 2rem; }
 
+  .fears { grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+  .fears li:last-child { grid-column: 1 / -1; }
+
   .programs,
   .race,
   .about,
+  .first-timers,
   .site-footer {
     padding-inline: max(var(--gutter), calc((100vw - var(--max)) / 2));
   }
